@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="P.Jaya Sri — CS Student. Explore my skills, projects, and contact information.">
+
+    <title>P.Jaya Sri | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        (function () {
+            let theme = "light";
+
+            try {
+                const savedTheme = localStorage.getItem("portfolio-theme");
+
+                if (savedTheme === "light" || savedTheme === "dark") {
+                    theme = savedTheme;
+                } else if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+                    theme = "dark";
+                }
+            } catch (error) {
+                theme = "light";
+            }
+
+            document.documentElement.setAttribute("data-theme", theme);
+        })();
+    </script>
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+        <nav class="navbar page-width" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="P.Jaya Sri, home">
+                P.JS<span class="brand-dot">.</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <button
+                class="theme-toggle"
+                id="theme-toggle"
+                type="button"
+                aria-label="Switch to dark mode"
+                aria-pressed="false"
+            >
+                Dark mode
+            </button>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero page-width" id="home" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow">
+                    <span class="accent-line" aria-hidden="true"></span>
+                    Personal Portfolio
+                </p>
+
+                <h1 id="hero-title">
+                    P.Jaya Sri
+                </h1>
+
+                <p class="hero-role">CS Student</p>
+
+                <p class="hero-description">
+                    Learning programming and exploring how technology
+                    can help address everyday problems.
+                </p>
+
+                <div class="hero-links">
+                    <a class="text-link" href="#projects">View projects</a>
+
+                    <a
+                        class="text-link"
+                        href="https://github.com/jayasripatnala91-source"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        GitHub
+                        <span class="sr-only">(opens in a new tab)</span>
+                    </a>
+                </div>
+            </div>
+
+            <figure class="hero-portrait">
+                <img
+                    src="photo.jpg"
+                    alt="Portrait of P.Jaya Sri"
+                    width="600"
+                    height="800"
+                    fetchpriority="high"
+                >
+
+                <figcaption>
+                    <span>P.Jaya Sri</span>
+                    <span>CS Student</span>
+                </figcaption>
+            </figure>
+        </section>
+
+        <section
+            class="about-section section-space"
+            id="about"
+            aria-labelledby="about-title"
+        >
+            <div class="page-width about-layout">
+                <div class="section-label">
+                    <span class="section-number">01</span>
+                    <span>About</span>
+                </div>
+
+                <div class="about-copy reveal">
+                    <h2 id="about-title">About me</h2>
+
+                    <p class="large-copy">
+                        I'm P.Jaya Sri, a Computer Science student
+                        with knowledge of C and the basics of C++.
+                    </p>
+
+                    <p>
+                        My skills also include HTML, CSS, JavaScript,
+                        and Python. My projects explore information
+                        verification and access to emergency resources.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section
+            class="skills-section section-space page-width"
+            id="skills"
+            aria-labelledby="skills-title"
+        >
+            <div class="section-label">
+                <span class="section-number">02</span>
+                <span>Skills</span>
+            </div>
+
+            <div class="skills-layout reveal">
+                <h2 id="skills-title">Technical skills</h2>
+
+                <div class="skill-groups">
+                    <div class="skill-group">
+                        <h3>Web technologies</h3>
+                        <p>HTML, CSS, JavaScript</p>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>Programming languages</h3>
+                        <p>Python, C, C++ (basics)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section
+            class="projects-section section-space"
+            id="projects"
+            aria-labelledby="projects-title"
+        >
+            <div class="page-width">
+                <div class="section-label">
+                    <span class="section-number">03</span>
+                    <span>Projects</span>
+                </div>
+
+                <h2 class="projects-heading reveal" id="projects-title">
+                    Selected projects
+                </h2>
+
+                <div class="project-list">
+                    <article class="project-row reveal">
+                        <div class="project-index">01</div>
+
+                        <div class="project-title">
+                            <h3>TruthCheck</h3>
+                        </div>
+
+                        <div class="project-description">
+                            <p>
+                                A platform for detecting fake news
+                                and fraudulent schemes.
+                            </p>
+
+                            <a
+                                class="text-link"
+                                href="mailto:patnalajayasri91@gmail.com?subject=TruthCheck%20Project%20Inquiry"
+                            >
+                                Ask about TruthCheck
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="project-row reveal">
+                        <div class="project-index">02</div>
+
+                        <div class="project-title">
+                            <h3>Saver</h3>
+                        </div>
+
+                        <div class="project-description">
+                            <p>
+                                An emergency blood donor and hospital
+                                finder designed to help people locate
+                                needed resources.
+                            </p>
+
+                            <a
+                                class="text-link"
+                                href="mailto:patnalajayasri91@gmail.com?subject=Saver%20Project%20Inquiry"
+                            >
+                                Ask about Saver
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section
+            class="contact-section section-space page-width"
+            id="contact"
+            aria-labelledby="contact-title"
+        >
+            <div class="section-label">
+                <span class="section-number">04</span>
+                <span>Contact</span>
+            </div>
+
+            <div class="contact-content reveal">
+                <h2 id="contact-title">Let's get in touch.</h2>
+
+                <a
+                    class="email-link text-link"
+                    href="mailto:patnalajayasri91@gmail.com"
+                >
+                    patnalajayasri91@gmail.com
+                </a>
+
+                <div class="contact-links">
+                    <a
+                        class="text-link"
+                        href="https://github.com/jayasripatnala91-source"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        GitHub
+                        <span class="sr-only">(opens in a new tab)</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="page-width footer-inner">
+            <p>P.Jaya Sri</p>
+            <a class="text-link" href="#home">Back to top</a>
+        </div>
+    </footer>
+</body>
+</html>
